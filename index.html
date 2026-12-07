@@ -531,7 +531,7 @@
   }
 
   .back-dual-top .back-title { margin-bottom: 1mm; }
-  .back-dual-top .back-desc { font-size: 8.6pt; line-height: 1.5; }
+  .back-dual-top .back-desc { font-size: 8.2pt; line-height: 1.48; white-space: pre-line; }
 
   .back-dual-bottom {
     display: grid;
@@ -715,14 +715,16 @@
         <div class="field">
           <label for="selBackPreset">ウラの説明文プリセット</label>
           <select id="selBackPreset">
-            <option value="普段はITの仕事をしている仲間です。スマホやパソコン、AIのちょっとした困りごとがあれば、わかる範囲でお手伝いします。">案A：王道・あたたかい（推奨・59字）</option>
-            <option value="普段はITの仕事をしている仲間です。スマホやパソコン、AIを使ったチラシや文章づくりなど、わかる範囲で相談にのります。">案B：お店の人向け（59字）</option>
-            <option value="普段はITの仕事をしている仲間です。スマホやパソコンの「これどうやるの？」があれば、会ったときに気軽に聞いてください。">案C：さらに柔らかく（59字）</option>
+            <option value="普段はITの仕事をしている仲間です。&#10;スマホやパソコン、AIのちょっとした困りごとがあれば、&#10;わかる範囲でお手伝いします。">案A：王道・あたたかい（推奨・59字）</option>
+            <option value="普段はITの仕事をしている仲間です。&#10;スマホやパソコン、AIを使ったチラシや文章づくりなど、&#10;わかる範囲で相談にのります。">案B：お店の人向け（59字）</option>
+            <option value="普段はITの仕事をしている仲間です。&#10;スマホやパソコンの「これどうやるの？」があれば、&#10;会ったときに気軽に聞いてください。">案C：さらに柔らかく（59字）</option>
           </select>
         </div>
         <div class="field">
           <label for="inpBackDesc">ウラの説明文（自由編集・45〜65字目安）</label>
-          <textarea id="inpBackDesc">普段はITの仕事をしている仲間です。スマホやパソコン、AIのちょっとした困りごとがあれば、わかる範囲でお手伝いします。</textarea>
+          <textarea id="inpBackDesc">普段はITの仕事をしている仲間です。
+スマホやパソコン、AIのちょっとした困りごとがあれば、
+わかる範囲でお手伝いします。</textarea>
         </div>
         <label class="check-row">
           <input type="checkbox" id="chkShowX">
